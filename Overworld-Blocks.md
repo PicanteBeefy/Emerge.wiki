@@ -1,4 +1,4 @@
-* [[Dirt]
+* [[Dirt]]
 * * [[Grass Block]]
 * * [[Coarse Dirt]]
 * * [[Rooted Dirt]]

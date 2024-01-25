@@ -1,4 +1,4 @@
-[[Overworld Blocks]]
-[[Nether Blocks]]
-[[End Blocks]]
-[[Other Blocks]]
+* [[Overworld Blocks]]
+* [[Nether Blocks]]
+* [[End Blocks]]
+* [[Other Blocks]]

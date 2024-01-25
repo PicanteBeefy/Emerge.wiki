@@ -5,6 +5,16 @@
   * [[Farmland]]
   * [[Dirt Path]]
   * [[Podzol]]
-  * [[Myscelium]]
+  * [[Mycelium]]
+* [[Gravel]]
+* [[Sand]]
+  * [[Sandstone]]
+  * [[Red Sand]]
+* [[Stone]]
+  * [[Cobblestone]]
+    * [[Mossy Cobblestone]]
+  * [[Andesite]]
+  * [[Granite]]
+  * [[Diorite]]
 
 
